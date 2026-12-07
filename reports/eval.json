@@ -1,0 +1,278 @@
+{
+  "planner": "offline-rules",
+  "summary": {
+    "n": 20,
+    "tool_selection": 0.8,
+    "answer_accuracy": 0.8,
+    "avg_tool_calls": 1.1,
+    "by_category": {
+      "single-tool": {
+        "n": 13,
+        "tools": 1.0,
+        "answer": 1.0
+      },
+      "multi-tool": {
+        "n": 2,
+        "tools": 0.5,
+        "answer": 0.5
+      },
+      "multi-step": {
+        "n": 3,
+        "tools": 0.0,
+        "answer": 0.0
+      },
+      "no-answer": {
+        "n": 1,
+        "tools": 1.0,
+        "answer": 1.0
+      },
+      "error": {
+        "n": 1,
+        "tools": 1.0,
+        "answer": 1.0
+      }
+    }
+  },
+  "tasks": [
+    {
+      "question": "What is the status of order ORD-1002?",
+      "category": "single-tool",
+      "tools_ok": true,
+      "answer_ok": true,
+      "steps": 1,
+      "called": [
+        "get_order"
+      ],
+      "answer": "Order ORD-1002 (Laptop 14-inch, 28,500 EGP) is shipped.",
+      "stop_reason": "answered"
+    },
+    {
+      "question": "Where is my order ord-1004?",
+      "category": "single-tool",
+      "tools_ok": true,
+      "answer_ok": true,
+      "steps": 1,
+      "called": [
+        "get_order"
+      ],
+      "answer": "Order ORD-1004 (Smartwatch, 4,200 EGP) is processing.",
+      "stop_reason": "answered"
+    },
+    {
+      "question": "How long does delivery take to Alexandria?",
+      "category": "single-tool",
+      "tools_ok": true,
+      "answer_ok": true,
+      "steps": 1,
+      "called": [
+        "search_docs"
+      ],
+      "answer": "Orders inside Cairo and Giza are delivered within 2 business days. Orders to other governorates take 3 to 5 business days. (source: shipping)",
+      "stop_reason": "answered"
+    },
+    {
+      "question": "Is shipping free for orders above 1,500 EGP?",
+      "category": "single-tool",
+      "tools_ok": true,
+      "answer_ok": true,
+      "steps": 1,
+      "called": [
+        "search_docs"
+      ],
+      "answer": "Shipping is free for orders of 1,500 EGP or more. Below that, a flat fee of 60 EGP applies. (source: shipping)",
+      "stop_reason": "answered"
+    },
+    {
+      "question": "How many days do I have to return a product?",
+      "category": "single-tool",
+      "tools_ok": true,
+      "answer_ok": true,
+      "steps": 1,
+      "called": [
+        "search_docs"
+      ],
+      "answer": "Products can be returned within 14 days of delivery if they are unused and in their original box. (source: returns)",
+      "stop_reason": "answered"
+    },
+    {
+      "question": "What is the warranty on laptops?",
+      "category": "single-tool",
+      "tools_ok": true,
+      "answer_ok": true,
+      "steps": 1,
+      "called": [
+        "search_docs"
+      ],
+      "answer": "Laptops and phones have a 12-month warranty. Accessories have a 6-month warranty. (source: warranty)",
+      "stop_reason": "answered"
+    },
+    {
+      "question": "Can I return opened earbuds?",
+      "category": "single-tool",
+      "tools_ok": true,
+      "answer_ok": true,
+      "steps": 1,
+      "called": [
+        "search_docs"
+      ],
+      "answer": "Opened headphones and earbuds cannot be returned for hygiene reasons unless they are faulty. (source: returns)",
+      "stop_reason": "answered"
+    },
+    {
+      "question": "Do you accept Fawry?",
+      "category": "single-tool",
+      "tools_ok": true,
+      "answer_ok": true,
+      "steps": 1,
+      "called": [
+        "search_docs"
+      ],
+      "answer": "We accept cash on delivery, debit and credit cards, and Fawry. (source: payment)",
+      "stop_reason": "answered"
+    },
+    {
+      "question": "مواعيد الفروع يوم الجمعة إيه؟",
+      "category": "single-tool",
+      "tools_ok": true,
+      "answer_ok": true,
+      "steps": 1,
+      "called": [
+        "search_docs"
+      ],
+      "answer": "الفروع مفتوحة يوميًا من 10 الصبح لحد 11 بالليل، ما عدا يوم الجمعة من 2 الضهر لحد 11 بالليل. (source: ar_store_hours)",
+      "stop_reason": "answered"
+    },
+    {
+      "question": "What is the shipping fee for an order of 1,200 EGP?",
+      "category": "single-tool",
+      "tools_ok": true,
+      "answer_ok": true,
+      "steps": 1,
+      "called": [
+        "search_docs"
+      ],
+      "answer": "Shipping is free for orders of 1,500 EGP or more. Below that, a flat fee of 60 EGP applies. (source: shipping)",
+      "stop_reason": "answered"
+    },
+    {
+      "question": "What is 28500 * 0.15?",
+      "category": "single-tool",
+      "tools_ok": true,
+      "answer_ok": true,
+      "steps": 1,
+      "called": [
+        "calculator"
+      ],
+      "answer": "28500 * 0.15 = 4275.",
+      "stop_reason": "answered"
+    },
+    {
+      "question": "If I pay 28500 / 12 per month, how much is each instalment?",
+      "category": "single-tool",
+      "tools_ok": true,
+      "answer_ok": true,
+      "steps": 1,
+      "called": [
+        "calculator"
+      ],
+      "answer": "28500 / 12 = 2375.",
+      "stop_reason": "answered"
+    },
+    {
+      "question": "How many days from 2026-11-22 to 2026-12-08?",
+      "category": "single-tool",
+      "tools_ok": true,
+      "answer_ok": true,
+      "steps": 1,
+      "called": [
+        "days_between"
+      ],
+      "answer": "There are 16 days from 2026-11-22 to 2026-12-08.",
+      "stop_reason": "answered"
+    },
+    {
+      "question": "What are the statuses of ORD-1001 and ORD-1003?",
+      "category": "multi-tool",
+      "tools_ok": true,
+      "answer_ok": true,
+      "steps": 2,
+      "called": [
+        "get_order"
+      ],
+      "answer": "Order ORD-1001 (Wireless earbuds, 1,250 EGP) is delivered, delivered on 2026-11-22. Order ORD-1003 (Phone charger, 350 EGP) is delivered, delivered on 2026-11-27.",
+      "stop_reason": "answered"
+    },
+    {
+      "question": "I bought ORD-1001. They are opened earbuds. Can I return them?",
+      "category": "multi-tool",
+      "tools_ok": false,
+      "answer_ok": false,
+      "steps": 1,
+      "called": [
+        "get_order"
+      ],
+      "answer": "Order ORD-1001 (Wireless earbuds, 1,250 EGP) is delivered, delivered on 2026-11-22.",
+      "stop_reason": "answered"
+    },
+    {
+      "question": "What is the combined total of ORD-1002 and ORD-1004 in EGP?",
+      "category": "multi-step",
+      "tools_ok": false,
+      "answer_ok": false,
+      "steps": 2,
+      "called": [
+        "get_order"
+      ],
+      "answer": "Order ORD-1002 (Laptop 14-inch, 28,500 EGP) is shipped. Order ORD-1004 (Smartwatch, 4,200 EGP) is processing.",
+      "stop_reason": "answered"
+    },
+    {
+      "question": "I received ORD-1003. How many days ago was it delivered?",
+      "category": "multi-step",
+      "tools_ok": false,
+      "answer_ok": false,
+      "steps": 1,
+      "called": [
+        "get_order"
+      ],
+      "answer": "Order ORD-1003 (Phone charger, 350 EGP) is delivered, delivered on 2026-11-27.",
+      "stop_reason": "answered"
+    },
+    {
+      "question": "How much per month is ORD-1006 if I split it over 12 instalments?",
+      "category": "multi-step",
+      "tools_ok": false,
+      "answer_ok": false,
+      "steps": 1,
+      "called": [
+        "get_order"
+      ],
+      "answer": "Order ORD-1006 (Phone 128GB, 16,000 EGP) is delivered, delivered on 2026-11-02.",
+      "stop_reason": "answered"
+    },
+    {
+      "question": "Do you sell cars?",
+      "category": "no-answer",
+      "tools_ok": true,
+      "answer_ok": true,
+      "steps": 1,
+      "called": [
+        "search_docs"
+      ],
+      "answer": "I couldn't find this in the store documents.",
+      "stop_reason": "answered"
+    },
+    {
+      "question": "What is the status of ORD-9999?",
+      "category": "error",
+      "tools_ok": true,
+      "answer_ok": true,
+      "steps": 1,
+      "called": [
+        "get_order"
+      ],
+      "answer": "I couldn't complete get_order: no order with id ORD-9999",
+      "stop_reason": "answered"
+    }
+  ]
+}

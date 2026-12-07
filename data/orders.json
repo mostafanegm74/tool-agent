@@ -1,0 +1,8 @@
+{
+  "ORD-1001": {"status": "delivered", "item": "Wireless earbuds", "total_egp": 1250, "ordered": "2026-11-20", "delivered": "2026-11-22", "city": "Giza"},
+  "ORD-1002": {"status": "shipped", "item": "Laptop 14-inch", "total_egp": 28500, "ordered": "2026-12-01", "delivered": null, "city": "Alexandria"},
+  "ORD-1003": {"status": "delivered", "item": "Phone charger", "total_egp": 350, "ordered": "2026-11-25", "delivered": "2026-11-27", "city": "Cairo"},
+  "ORD-1004": {"status": "processing", "item": "Smartwatch", "total_egp": 4200, "ordered": "2026-12-05", "delivered": null, "city": "Mansoura"},
+  "ORD-1005": {"status": "cancelled", "item": "Bluetooth speaker", "total_egp": 900, "ordered": "2026-11-10", "delivered": null, "city": "Cairo"},
+  "ORD-1006": {"status": "delivered", "item": "Phone 128GB", "total_egp": 16000, "ordered": "2026-10-30", "delivered": "2026-11-02", "city": "Giza"}
+}
